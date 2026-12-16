@@ -55,6 +55,7 @@
 | Institution | University | Location |
 | :--- | :--- | :--- |
 | **GRD Institute of Management and Technology** | Uttarakhand Technical University (UTU) | Dehradun, Uttarakhand |
+| **GRD Institute of Management and Technology** | Uttarakhand Technical University (UTU) | Dehradun, Uttarakhand |
 
 ---
 
