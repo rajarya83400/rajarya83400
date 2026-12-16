@@ -54,7 +54,8 @@
 
 | Institution | University | Location |
 | :--- | :--- | :--- |
-| **GRD Institute of Management and Technology** | Uttarakhand Technical University (UTU) | Dehradun, Uttarakhand |
+| **10th** | K.R. SEN. SEC. SCHOOL | Bettiah West Champaran, Bihar |
+| **12th** | SNS COLLEGE | Motihari East Champaran, Bihar |
 | **GRD Institute of Management and Technology** | Uttarakhand Technical University (UTU) | Dehradun, Uttarakhand |
 
 ---
