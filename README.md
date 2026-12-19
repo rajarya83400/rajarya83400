@@ -2,8 +2,8 @@
      VIVEK KUMAR | GITHUB PROFILE README
      Repository: rajarya83400/rajarya83400
      File: README.md
-     ========================================================= --><div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=VIVEK%20KUMAR&fontSize=64&fontColor=00E5FF&stroke=00E5FF&strokeWidth=1&animation=fadeIn&color=0:050816,50:101B35,100:050816&desc=ANDROID%20%7C%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=70&descColor=FFFFFF" width="100%" alt="Vivek Kumar - Android and Full Stack Developer" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=720&height=48&lines=Building+Ideas+Into+Digital+Products;Android+Application+Developer;Full+Stack+Web+Developer;Turning+Real+World+Problems+Into+Solutions" alt="Animated developer introduction" />
+     ========================================================= --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=300&text=VIVEK%20KUMAR&fontSize=76&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&stroke=00E5FF&strokeWidth=2&color=0:09001F,25:1A0B3D,55:32105C,80:123B66,100:061426&desc=ANDROID%20DEVELOPER%20%20%E2%80%A2%20%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=60&descColor=67F7FF" width="100%" alt="Vivek Kumar - Android and Full Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=FF4DDE&center=true&vCenter=true&width=820&height=55&lines=Building+Ideas+Into+Digital+Products;Android+Application+Developer;Full+Stack+Web+Developer;Turning+Real+World+Problems+Into+Solutions" alt="Animated developer introduction" />
 
 
 <a href="https://github.com/rajarya83400">
@@ -87,14 +87,13 @@ Web Development Vercel
 <div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=rajarya83400&show_icons=true&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=E2E8F0&rank_icon=github&include_all_commits=true" alt="Vivek's GitHub statistics"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajarya83400&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=E2E8F0" alt="Most used programming languages"/>
 
 
-<img width="75%" src="https://streak-stats.demolab.com?user=rajarya83400&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub contribution streak"/></div>05 — Contribution Activity
-<div align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rajarya83400&bg_color=050816&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/></div>06 — Education
+<img width="75%" src="https://streak-stats.demolab.com?user=rajarya83400&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub contribution streak"/></div>05 — Education
 Qualification	Institution	Location
 10th	K.R. Senior Secondary School	Bettiah, Bihar
 12th	SNS College	Motihari, Bihar
 Engineering	GRD Institute of Management and Technology	Dehradun, Uttarakhand
 University Affiliation	Uttarakhand Technical University	Uttarakhand
-07 — Connect With Me
+06 — Connect With Me
 <div align="center"><a href="https://github.com/rajarya83400">
   <img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub"/>
 </a>
