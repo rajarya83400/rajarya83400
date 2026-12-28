@@ -118,16 +118,6 @@ I'm **Vivek Kumar** — a Computer Science Engineering student and builder focus
 
 ## 04 · GitHub Analytics
 
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rajarya83400&show_icons=true&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=00E5FF&text_color=E2E8F0&rank_icon=github&include_all_commits=true" alt="Vivek's GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajarya83400&layout=compact&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=E2E8F0" alt="Most used programming languages" />
-
-  <br/><br/>
-
-  <img width="78%" src="https://streak-stats.demolab.com?user=rajarya83400&theme=transparent&hide_border=true&background=050816&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub contribution streak" />
-
-</div>
 
 ---
 
